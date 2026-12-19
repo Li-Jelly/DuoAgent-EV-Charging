@@ -1,0 +1,396 @@
+{
+  "timestamp": "2026-12-19T11:31:39+0800",
+  "host": "ljj-Vivobook-ASUSLaptop-X3500PA-K3500PA",
+  "python": "3.10.22 | packaged by conda-forge | (main, Oct  6 2026, 23:02:24) [GCC 14.4.0]",
+  "ev2gym_root": "/home/ljj/sim-validation/EV2Gym",
+  "ev2gym_version": "unknown",
+  "ev2gym_commit": "55ef368c25a58476a9eeaed5111f112a63a38ca8",
+  "versions": {
+    "numpy": "1.24.0",
+    "pandas": "2.0.0",
+    "scipy": "1.15.3",
+    "gymnasium": "1.0.0"
+  },
+  "config_path": "/home/ljj/DuoAgent-EV-Charging/experiments/exp1_dynamic_allocation/config.yaml",
+  "config_sha256": "c50cb7d3220a7451dffb61c7d8a86c74fb28e60a2968972694b104c2213c30b6",
+  "seed": 0,
+  "strategies": [
+    "RoundRobin",
+    "ALAP",
+    "RH-LP"
+  ],
+  "platform_mpc_attempts": [
+    {
+      "class": "eMPC_G2V",
+      "status": "failed",
+      "error": "AssertionError: MPC baseline only works with one port per charger."
+    },
+    {
+      "class": "OCMF_G2V",
+      "status": "failed",
+      "error": "AssertionError: MPC baseline only works with one port per charger."
+    }
+  ],
+  "scenario_signature": [
+    [
+      4,
+      43,
+      31.1189
+    ],
+    [
+      27,
+      46,
+      33.4567
+    ],
+    [
+      34,
+      53,
+      32.6262
+    ],
+    [
+      35,
+      57,
+      30.7849
+    ],
+    [
+      36,
+      61,
+      36.1413
+    ],
+    [
+      51,
+      61,
+      33.0169
+    ],
+    [
+      56,
+      73,
+      38.3713
+    ],
+    [
+      60,
+      75,
+      43.0
+    ],
+    [
+      61,
+      77,
+      32.9612
+    ],
+    [
+      64,
+      79,
+      30.7197
+    ],
+    [
+      64,
+      79,
+      34.3046
+    ]
+  ],
+  "scenario_identical_across_strategies": true,
+  "notes": {
+    "constraint": "Transformer limit enforced by safety layer for all strategies; violation count after stepping must be 0.",
+    "mpc": "EV2Gym built-in MPC baselines require one port per charging station; this scenario uses one station with 5 ports, so they fail at init. RH-LP is the optimization baseline.",
+    "afap": "ChargeAsFastAsPossible is not used as a valid constrained baseline."
+  },
+  "per_strategy_meta": {
+    "RoundRobin": {
+      "scenario_signature": [
+        [
+          4,
+          43,
+          31.1189
+        ],
+        [
+          27,
+          46,
+          33.4567
+        ],
+        [
+          34,
+          53,
+          32.6262
+        ],
+        [
+          35,
+          57,
+          30.7849
+        ],
+        [
+          36,
+          61,
+          36.1413
+        ],
+        [
+          51,
+          61,
+          33.0169
+        ],
+        [
+          56,
+          73,
+          38.3713
+        ],
+        [
+          60,
+          75,
+          43.0
+        ],
+        [
+          61,
+          77,
+          32.9612
+        ],
+        [
+          64,
+          79,
+          30.7197
+        ],
+        [
+          64,
+          79,
+          34.3046
+        ]
+      ],
+      "requested_kwh": 173.4983063485248,
+      "delivered_per_ev_kwh": [
+        18.881072348141192,
+        16.5433077176995,
+        11.163791227294162,
+        13.835079555270283,
+        13.85866266972252,
+        6.913143181026051,
+        8.828678866804651,
+        7.0,
+        7.93880017222147,
+        7.33033754235008,
+        7.325433067994872
+      ],
+      "cs_max_power_kw": 22.17025033688163,
+      "n_ports": 5,
+      "final_stats": {
+        "total_ev_served": "11",
+        "total_profits": -24.977298738659787,
+        "total_energy_charged": 119.16264173896965,
+        "total_energy_discharged": "0",
+        "average_user_satisfaction": 0.9020363636363634,
+        "power_tracker_violation": 66.40334139456499,
+        "tracking_error": 11601.16024599649,
+        "energy_tracking_error": 190.42594004714562,
+        "energy_user_satisfaction": 90.20363636363635,
+        "std_energy_user_satisfaction": 8.707546646159374,
+        "min_energy_user_satisfaction": 76.1,
+        "total_steps_min_emergency_battery_capacity_violation": 0.0,
+        "total_transformer_overload": 0.0,
+        "battery_degradation": 0.00027608145450739105,
+        "battery_degradation_calendar": 0.00015085998697496927,
+        "battery_degradation_cycling": 0.0001252214675324218,
+        "total_reward": -7197.309398142158,
+        "saved_grid_energy": 0.0,
+        "voltage_violation": 0.0,
+        "voltage_violation_counter": 0.0,
+        "voltage_violation_counter_per_step": 0.0,
+        "action_mask": "[0. 0. 0. 0. 0.]"
+      }
+    },
+    "ALAP": {
+      "scenario_signature": [
+        [
+          4,
+          43,
+          31.1189
+        ],
+        [
+          27,
+          46,
+          33.4567
+        ],
+        [
+          34,
+          53,
+          32.6262
+        ],
+        [
+          35,
+          57,
+          30.7849
+        ],
+        [
+          36,
+          61,
+          36.1413
+        ],
+        [
+          51,
+          61,
+          33.0169
+        ],
+        [
+          56,
+          73,
+          38.3713
+        ],
+        [
+          60,
+          75,
+          43.0
+        ],
+        [
+          61,
+          77,
+          32.9612
+        ],
+        [
+          64,
+          79,
+          30.7197
+        ],
+        [
+          64,
+          79,
+          34.3046
+        ]
+      ],
+      "requested_kwh": 173.4983063485248,
+      "delivered_per_ev_kwh": [
+        11.00107234814119,
+        10.0033077176995,
+        11.003791227294165,
+        7.015079555270283,
+        6.0086626697225185,
+        7.013143181026052,
+        6.568678866804646,
+        1.8999999999999986,
+        4.9088001722214685,
+        5.910337542350085,
+        4.745433067994867
+      ],
+      "cs_max_power_kw": 22.17025033688163,
+      "n_ports": 5,
+      "final_stats": {
+        "total_ev_served": "11",
+        "total_profits": -15.601398647380874,
+        "total_energy_charged": 75.9056162934019,
+        "total_energy_discharged": "0",
+        "average_user_satisfaction": 0.8228727272727272,
+        "power_tracker_violation": 7.990158221412136,
+        "tracking_error": 13620.65511070341,
+        "energy_tracking_error": 204.476373906137,
+        "energy_user_satisfaction": 82.28727272727272,
+        "std_energy_user_satisfaction": 5.71852665530537,
+        "min_energy_user_satisfaction": 73.26,
+        "total_steps_min_emergency_battery_capacity_violation": 0.0,
+        "total_transformer_overload": 0.0,
+        "battery_degradation": 0.0002020460242334064,
+        "battery_degradation_calendar": 0.0001338115920885415,
+        "battery_degradation_cycling": 6.823443214486488e-05,
+        "total_reward": -9009.624502117786,
+        "saved_grid_energy": 0.0,
+        "voltage_violation": 0.0,
+        "voltage_violation_counter": 0.0,
+        "voltage_violation_counter_per_step": 0.0,
+        "action_mask": "[0. 0. 0. 0. 0.]"
+      }
+    },
+    "RH-LP": {
+      "scenario_signature": [
+        [
+          4,
+          43,
+          31.1189
+        ],
+        [
+          27,
+          46,
+          33.4567
+        ],
+        [
+          34,
+          53,
+          32.6262
+        ],
+        [
+          35,
+          57,
+          30.7849
+        ],
+        [
+          36,
+          61,
+          36.1413
+        ],
+        [
+          51,
+          61,
+          33.0169
+        ],
+        [
+          56,
+          73,
+          38.3713
+        ],
+        [
+          60,
+          75,
+          43.0
+        ],
+        [
+          61,
+          77,
+          32.9612
+        ],
+        [
+          64,
+          79,
+          30.7197
+        ],
+        [
+          64,
+          79,
+          34.3046
+        ]
+      ],
+      "requested_kwh": 173.4983063485248,
+      "delivered_per_ev_kwh": [
+        18.881072348141192,
+        16.5433077176995,
+        17.373791227294163,
+        19.215079555270286,
+        8.92866266972252,
+        6.003143181026054,
+        11.628678866804648,
+        7.0,
+        13.39880017222147,
+        4.000337542350081,
+        0.0
+      ],
+      "cs_max_power_kw": 22.17025033688163,
+      "n_ports": 5,
+      "final_stats": {
+        "total_ev_served": "11",
+        "total_profits": -26.407478502598558,
+        "total_energy_charged": 122.70777048954794,
+        "total_energy_discharged": "0",
+        "average_user_satisfaction": 0.9081355762400093,
+        "power_tracker_violation": 82.66674508116921,
+        "tracking_error": 11733.451547864579,
+        "energy_tracking_error": 195.01251313986967,
+        "energy_user_satisfaction": 90.81355762400095,
+        "std_energy_user_satisfaction": 12.148556659367783,
+        "min_energy_user_satisfaction": 68.60913386401026,
+        "total_steps_min_emergency_battery_capacity_violation": 0.0,
+        "total_transformer_overload": 0.0,
+        "battery_degradation": 0.00028545207018691856,
+        "battery_degradation_calendar": 0.00014857031176504856,
+        "battery_degradation_cycling": 0.00013688175842186995,
+        "total_reward": -7420.0447878136265,
+        "saved_grid_energy": 0.0,
+        "voltage_violation": 0.0,
+        "voltage_violation_counter": 0.0,
+        "voltage_violation_counter_per_step": 0.0,
+        "action_mask": "[0. 0. 0. 0. 0.]"
+      }
+    }
+  }
+}
