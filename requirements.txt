@@ -1,0 +1,9 @@
+# Core project-level Python dependencies.
+# The two simulation platforms are validated in separate virtual environments;
+# see docs/experiment_log.md for the exact install commands and pins.
+numpy>=1.24,<2.3
+pandas>=2.0
+matplotlib>=3.7
+pyyaml>=6.0
+python-dotenv>=1.0
+pytest>=8.0

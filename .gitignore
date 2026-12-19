@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Raw data and large artifacts
+data/raw/
+data/processed/
+*.pkl
+*.pth
+*.pt
+*.npz
+*.h5
+*.zip
+*.tar.gz
+replays/
+results/
+logs/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
