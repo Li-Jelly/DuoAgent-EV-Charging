@@ -1,0 +1,30 @@
+{
+  "timestamp": "2026-12-20T13:14:12+0800",
+  "scales": [
+    5,
+    10,
+    20,
+    40
+  ],
+  "seeds": [
+    0
+  ],
+  "architectures": [
+    "flat-naive",
+    "flat-distributed",
+    "hierarchical"
+  ],
+  "failure_step": 48,
+  "failure_modes": {
+    "none": "no failure",
+    "charger": "one active charger agent fails at failure_step",
+    "manager": "hierarchical Station Manager fails at failure_step (fail-closed: zero actions)"
+  },
+  "base_config": "/home/ljj/DuoAgent-EV-Charging/experiments/exp1_dynamic_allocation/config.yaml",
+  "configs": {
+    "5": "/home/ljj/DuoAgent-EV-Charging/experiments/exp2b_fair_arch_scaling/configs/scenario_ports_5.yaml",
+    "10": "/home/ljj/DuoAgent-EV-Charging/experiments/exp2b_fair_arch_scaling/configs/scenario_ports_10.yaml",
+    "20": "/home/ljj/DuoAgent-EV-Charging/experiments/exp2b_fair_arch_scaling/configs/scenario_ports_20.yaml",
+    "40": "/home/ljj/DuoAgent-EV-Charging/experiments/exp2b_fair_arch_scaling/configs/scenario_ports_40.yaml"
+  }
+}
